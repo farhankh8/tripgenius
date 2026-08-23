@@ -83,3 +83,11 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 ## 👤 Author
 **KH Mohammad Farhan**  
 Final-year BCA Student | AI, Cloud Computing & DevOps
+
+## 🤝 Contributing
+
+Improvements are welcome!
+
+1. Fork the repo and create your branch (`git checkout -b my-fix`)
+2. Commit your changes
+3. Open a pull request describing what you changed
